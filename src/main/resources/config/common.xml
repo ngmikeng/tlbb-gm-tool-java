@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<common>
+    <menpai>
+        <item value="0">Shaolin</item>
+        <item value="1">Ming Sect</item>
+        <item value="2">Beggar Clan</item>
+        <item value="3">Wudang</item>
+        <item value="4">Emei</item>
+        <item value="5">Xin Xiu</item>
+        <item value="6">Tianlong</item>
+        <item value="7">Tianshan</item>
+        <item value="8">Xiaoyao</item>
+        <item value="9">None</item>
+        <item value="10">Murong</item>
+        <item value="11">Tang Sect</item>
+        <item value="12">Guigu</item>
+    </menpai>
+    <attr1>
+        <item value="0">Max HP</item>
+        <item value="1">Max HP %</item>
+        <item value="2">HP Regen</item>
+        <item value="3">Max MP</item>
+        <item value="4">Max MP %</item>
+        <item value="5">MP Regen</item>
+        <item value="6">Ice Attack</item>
+        <item value="7">Ice Resist</item>
+        <item value="8">Slow Duration</item>
+        <item value="9">Fire Attack</item>
+        <item value="10">Fire Resist</item>
+        <item value="11">Weaken Duration</item>
+        <item value="12">Mystic Attack</item>
+        <item value="13">Mystic Resist</item>
+        <item value="14">Stun Duration</item>
+        <item value="15">Poison Attack</item>
+        <item value="16">Poison Resist</item>
+        <item value="17">Poison Duration</item>
+        <item value="18">All Resistances</item>
+        <item value="19">Physical Attack</item>
+        <item value="20">Base Phys ATK %</item>
+        <item value="21">Weapon Base Phys ATK %</item>
+        <item value="22">Physical Defense</item>
+        <item value="23">Base Phys DEF %</item>
+        <item value="24">Armor Base Phys DEF %</item>
+        <item value="25">Phys DMG Reduction %</item>
+        <item value="26">Magical Attack</item>
+        <item value="27">Base Magic ATK %</item>
+        <item value="28">Weapon Base Magic ATK %</item>
+        <item value="29">Magical Defense</item>
+        <item value="30">Base Magic DEF %</item>
+        <item value="31">Armor Base Magic DEF %</item>
+    </attr1>
+    <attr2>
+        <item value="0">Magic DMG Reduction %</item>
+        <item value="1">Attack Speed</item>
+        <item value="2">Cooldown Reduction</item>
+        <item value="3">Hit Rate</item>
+        <item value="4">Dodge</item>
+        <item value="5">Critical Hit</item>
+        <item value="6">Chance to Ignore Defense</item>
+        <item value="7">Movement Speed</item>
+        <item value="8">Reflect Damage</item>
+        <item value="9">MP Damage Absorption</item>
+        <item value="10">Strength</item>
+        <item value="11">Spirit</item>
+        <item value="12">Constitution</item>
+        <item value="13">Will</item>
+        <item value="14">Agility</item>
+        <item value="15">Crit Defense</item>
+        <item value="16">All Attributes</item>
+        <item value="17">HP Steal</item>
+        <item value="18">MP Steal</item>
+        <item value="19">Increase Skill Level</item>
+        <item value="20">Increase All Skill Levels</item>
+        <item value="21">Special Skill Trigger %</item>
+        <item value="22">Ignore Ice Resist</item>
+        <item value="23">Ignore Fire Resist</item>
+        <item value="24">Ignore Mystic Resist</item>
+        <item value="25">Ignore Poison Resist</item>
+        <item value="26">Base Phys ATK</item>
+        <item value="27">Base Magic ATK</item>
+        <item value="28">Base Phys DEF</item>
+        <item value="29">Base Magic DEF</item>
+        <item value="30">Base Crit Defense</item>
+        <item value="31">Base Dodge</item>
+    </attr2>
+</common>

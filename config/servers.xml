@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<servers>
+  <server name="Localhost Old Version">
+    <host>localhost</host>
+    <port>3306</port>
+    <accountDb>web</accountDb>
+    <gameDb>tlbbdb</gameDb>
+    <user>root</user>
+    <password>root</password>
+    <disabled_ssl>1</disabled_ssl>
+    <server_type>0</server_type>
+    <client_path/>
+  </server>
+  <server name="HJ Version">
+    <host>192.168.200.128</host>
+    <port>3306</port>
+    <accountDb>web</accountDb>
+    <gameDb>tlbbdb2</gameDb>
+    <user>root</user>
+    <password>Tlbb@1234!</password>
+    <disabled_ssl>1</disabled_ssl>
+    <server_type>1</server_type>
+    <client_path/>
+  </server>
+  <server name="Test local">
+    <host>127.0.0.1</host>
+    <port>3306</port>
+    <accountDb>web</accountDb>
+    <gameDb>tlbbdb</gameDb>
+    <user>root</user>
+    <password>tlbb1234</password>
+    <disabled_ssl>1</disabled_ssl>
+    <server_type>0</server_type>
+    <client_path>C:\Users\rnnre\TLBB_2007\KyUCFPT</client_path>
+  </server>
+</servers>
